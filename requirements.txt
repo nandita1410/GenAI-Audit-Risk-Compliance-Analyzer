@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-groq
+langchain-community
+fastembed
+faiss-cpu
+pypdf
+python-dotenv
+python-docx
+pymupdf4llm
